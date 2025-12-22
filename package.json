@@ -1,0 +1,23 @@
+{
+  "name": "projectmanagement",
+  "version": "1.0.0",
+  "description": "A project management application",
+  "keywords": [
+    "backend",
+    "api",
+    "project",
+    "management",
+    "app",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "author": "samreen saif",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.7.4"
+  }
+}
